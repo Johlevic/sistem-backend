@@ -38,7 +38,7 @@ final class ClienteController extends AbstractController
         $em->flush();
 
         return $this->json([
-            'message' => 'Cliente creado exitosamente',
+            'message' => 'Cliente creado exitosamente.',
             'cliente' => $cliente
         ], 201);
     }
